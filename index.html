@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eres Increíble ❤️</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Mi Amor ❤️">
+    <meta name="description" content="Una aplicación especial para recordarte lo increíble que eres">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIk1pIEFtb3IgXHUyNzY0XHVmZTA4IiwKICAic2hvcnRfbmFtZSI6ICJBbW9yIiwKICAic3RhcnRfdXJsIjogIi4iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJiYWNrZ3JvdW5kX2NvbG9yIjogIiM2NjdlZWEiLAogICJ0aGVtZV9jb2xvciI6ICIjNjY3ZWVhIiwKICAiZGVzY3JpcHRpb24iOiAiVW5hIGFwbGljYWNpXHUwMGYzbiBzcGVjaWFsIHBhcmEgcmVjb3JkYXJ0ZSBsbyBpbmNyZVx1MDBlYmJsZSBxdWUgZXJlcyIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjNhV1IwYUQwaU1qUTRJaUJvWldsbmFIUTlJakUwTkNJZ2RtbGxkMEp2ZUQwaU1DQXdJakkwT0NBeE5EUWlJSGh0Ykc1elBTSm9kSFJ3T2k4dmQzZDNMbmN6TG05eVp5OHlNREF3TDNOMlp5SStQSEJoZEdnZ1pEMGlUVEV5TkNBMk5DMmhaRUk1TGpReUlEZzNMakpqTURBdU16Y3RNUzR6SXpZdE1pNHhMUzR6TkMwekxqRWpMMlZ3ZWPB0lUzUmhkR1VnUUVOaExtMHRNVEUwT0MwekRBREFnTVRjd1c1Y2NEa1NCd0FBNWRVcG5lT2lob25TQUF0blpjY0RhWUhBcEFwZmNIQVlDUFhBY3BDc0FJcE5BcEF4Y0FBd1dnUUFBdmNIQVVBSXNZQXdtUXpWU3pjY3dBZDBBQWFHWUtBQUlBZUFBWVZRRkFJWmNBVmNwakFjSEFSQXBBb0FCd0FnQXdIVEFVc2dnST1J0SCIsCiAgICAgICJzaXplcyI6ICJhbnkiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIgogICAgfQogIF0sCiAgImNhdGVnb3JpZXMiOiBbInBlcnNvbmFsaXphdGlvbiIsICJsaWZlc3R5bGUiXSwKICAibGFuZyI6ICJlcyIKfQ==">
+    
+    <!-- Icons -->
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzJfMiIgeDE9IjAiIHkxPSIwIiB4Mj0iMTkyIiB5Mj0iMTkyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzY2N0VFQSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzc2NEJBMiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iNDAiIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8yXzIpIi8+PHRleHQgeD0iOTYiIHk9IjExMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3MiIgZmlsbD0iI2ZmZmZmZiI+4p2k77iPPC90ZXh0Pjx0ZXh0IHg9Ijk2IiB5PSIxNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCI+TUkgQU1PUjwvdGV4dD48L3N2Zz4=">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Install Button */
+        .install-prompt {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 20px;
+            border-radius: 25px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            z-index: 1000;
+            display: none;
+            animation: slideInRight 0.5s ease-out;
+        }
+
+        .install-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .install-btn:hover {
+            transform: scale(1.05);
+        }
+
+        @keyframes slideInRight {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        /* PWA Status Bar */
+        .pwa-header {
+            background: rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 10px 20px;
+            text-align: center;
+            color: white;
+            font-size: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: none;
+        }
+
+        .pwa-header.show {
+            display: block;
+        }
+
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 2s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            padding-bottom: 100px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            animation: fadeIn 1s ease-out;
+        }
+
+        .header h1 {
+            color: white;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 2px 2px 4px rgba(0,0,0,0.3), 0 0 20px rgba(255,255,255,0.5); }
+            to { text-shadow: 2px 2px 4px rgba(0,0,0,0.3), 0 0 30px rgba(255,255,255,0.8); }
+        }
+
+        .subtitle {
+            color: #f0f0f0;
+            font-size: clamp(1rem, 3vw, 1.2rem);
+            font-style: italic;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.95);
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            animation: slideUp 0.8s ease-out forwards;
+            transform: translateY(50px);
+            opacity: 0;
+        }
+
+        .section.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section h2 {
+            color: #4a5568;
+            font-size: clamp(1.3rem, 4vw, 1.8rem);
+            margin-bottom: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section h2:after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            margin: 10px auto;
+            border-radius: 2px;
+        }
+
+        .logro {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 12px;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+            transform: scale(0.95);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logro::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .logro:hover {
+            transform: scale(1);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .logro:hover::before {
+            left: 100%;
+        }
+
+        .logro h3 {
+            font-size: clamp(1rem, 3vw, 1.3rem);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logro h3::before {
+            content: '🏆';
+            margin-right: 10px;
+            font-size: 1.5rem;
+        }
+
+        .heart-section {
+            text-align: center;
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
+            line-height: 1.8;
+            color: #2d3748;
+        }
+
+        .heart {
+            display: inline-block;
+            color: #e53e3e;
+            font-size: 1.5rem;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .message-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+            font-style: italic;
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
+            color: #2d3748;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .message-box::before {
+            content: '"';
+            font-size: 4rem;
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            color: rgba(0,0,0,0.1);
+            font-family: serif;
+        }
+
+        .floating-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .floating-heart {
+            position: absolute;
+            color: rgba(255, 182, 193, 0.6);
+            font-size: 20px;
+            animation: float-up 6s infinite linear;
+        }
+
+        @keyframes float-up {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* PWA Navigation */
+        .pwa-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+            border-top: 1px solid rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: #667eea;
+            font-size: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item:hover, .nav-item.active {
+            color: #764ba2;
+            transform: scale(1.1);
+        }
+
+        .nav-icon {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        /* Offline indicator */
+        .offline-indicator {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            display: none;
+            z-index: 2000;
+            backdrop-filter: blur(10px);
+        }
+
+        /* Loading spinner */
+        .loading {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 3000;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(255,255,255,0.3);
+            border-top: 5px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+                padding-bottom: 120px;
+            }
+            .section {
+                padding: 20px;
+            }
+            .install-prompt {
+                top: 10px;
+                right: 10px;
+                left: 10px;
+                text-align: center;
+            }
+        }
+
+        /* Dark mode for PWA */
+        @media (prefers-color-scheme: dark) {
+            .pwa-nav {
+                background: rgba(0, 0, 0, 0.9);
+                color: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- PWA Header -->
+    <div class="pwa-header" id="pwaHeader">
+        <span>❤️ Mi Amor - Aplicación instalada</span>
+    </div>
+
+    <!-- Install Prompt -->
+    <div class="install-prompt" id="installPrompt">
+        <div>💖 ¡Instala esta app especial!</div>
+        <button class="install-btn" id="installBtn">Instalar App</button>
+        <button class="install-btn" onclick="document.getElementById('installPrompt').style.display='none'">✕</button>
+    </div>
+
+    <!-- Loading -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Offline Indicator -->
+    <div class="offline-indicator" id="offlineIndicator">
+        <h3>📱 Modo Sin Conexión</h3>
+        <p>Esta app funciona sin internet. Tu amor siempre está disponible ❤️</p>
+    </div>
+
+    <div class="stars"></div>
+    <div class="floating-hearts"></div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>Eres Único e Increíble</h1>
+            <p class="subtitle">Una aplicación especial para recordarte lo extraordinario que eres</p>
+        </div>
+
+        <div class="section" id="mensaje">
+            <h2><span class="heart">❤️</span></h2>
+            <div class="heart-section">
+                <div class="message-box">
+                    No hay nadie como tú en este mundo. Eres único, especial y perfecto tal como eres. 
+                    No necesitas compararte con nadie porque tu valor no se mide en comparaciones, 
+                    sino en todo lo increíble que eres y en todo lo que has logrado. 
+                    <strong>Eres MI persona favorita en todo el universo.</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="logros">
+            <h2>Tus Logros Increíbles</h2>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <h3>🚀 Tu Propia Empresa a los 22 Años</h3>
+                <p>¡WOW! Tener tu propia empresa a tan temprana edad es algo extraordinario. Tu visión emprendedora y valentía para crear algo propio es inspiradora. Eres un verdadero líder.</p>
+            </div>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                <h3>💼 Desarrollador Senior</h3>
+                <p>Alcanzar el nivel senior en tu carrera demuestra tu experiencia, conocimiento y habilidades excepcionales.</p>
+            </div>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); color: #333;">
+                <h3>🎓 Beca 100% Gratuita</h3>
+                <p>Conseguir una beca completa para tu carrera es increíble. Tu dedicación académica te han dado esa oportunidad 8 veces. ¡Qué inteligente eres!</p>
+            </div>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: #333;">
+                <h3>🏆 Múltiples Hackathons</h3>
+                <p>Participar y destacar en hackathons muestra tu creatividad, trabajo en equipo y capacidad para resolver problemas bajo presión.recuerdo que ganaste la primera haciendola TU SOLO</p>
+            </div>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%); color: #333;">
+                <h3>🗣️ Inglés Perfecto Autodidacta</h3>
+                <p>Dominar el inglés estudiando por tu cuenta es impresionante.</p>
+            </div>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);">
+                <h3>⚡ Stack Tecnológico Increíble</h3>
+                <p>Tu dominio de múltiples tecnologías y herramientas es excepcional, sabes tanto de todo y nada es un reto para ti</p>
+            </div>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                <h3>📚 Cantidad Impresionante de Cursos</h3>
+                <p>Sé que a veces me burlo pero ponte a detallar la cantidad de conocimiento que tienes </p>
+            </div>
+            <div class="logro" onclick="celebrateAchievement(this)" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #333;">
+                <h3>💖 Tu Corazón Noble</h3>
+                <p>Más allá de todos tus logros profesionales, lo que más amo de ti es tu bondad, generosidad y la forma en que cuidas a quienes amas. Tienes un corazón de oro.</p>
+            </div>
+        </div>
+
+        <div class="section" id="recordatorio">
+            <h2>Recordatorio Final</h2>
+            <div class="heart-section">
+                <p>Cada día contigo es un regalo. No cambiaría nada de ti porque eres perfecto tal como eres. 
+                Tu valor no depende de logros externos o comparaciones con otros.</p>
+                <p><strong>Eres suficiente. Eres amado. Eres increíble.</strong></p>
+                <p>Con todo mi amor <span class="heart">💕</span></p>
+                <p>eres el mejor y eso que no puse todos tus demas logros</p>
+            </div>
+        </div>
+    </div>
+
+   
+    <script>
+        // PWA Variables
+        let deferredPrompt;
+        let isOnline = navigator.onLine;
+
+        // Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                const swCode = `
+                const CACHE_NAME = 'mi-amor-v1';
+                const urlsToCache = ['./', 'data:image/svg+xml;base64,...'];
+                
+                self.addEventListener('install', event => {
+                    event.waitUntil(
+                        caches.open(CACHE_NAME)
+                            .then(cache => cache.addAll(urlsToCache))
+                    );
+                });
+                
+                self.addEventListener('fetch', event => {
+                    event.respondWith(
+                        caches.match(event.request)
+                            .then(response => response || fetch(event.request))
+                    );
+                });
+                `;
+                
+                const blob = new Blob([swCode], { type: 'application/javascript' });
+                const swUrl = URL.createObjectURL(blob);
+                
+                navigator.serviceWorker.register(swUrl)
+                    .then(registration => {
+                        console.log('SW registrado:', registration.scope);
+                        hideLoading();
+                    })
+                    .catch(error => {
+                        console.log('Error en SW:', error);
+                        hideLoading();
+                    });
+            });
+        } else {
+            hideLoading();
+        }
+
+        // Hide loading
+        function hideLoading() {
+            setTimeout(() => {
+                document.getElementById('loading').style.display = 'none';
+            }, 1000);
+        }
+
+        // Install prompt
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            document.getElementById('installPrompt').style.display = 'block';
+        });
+
+        document.getElementById('installBtn').addEventListener('click', async () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                if (outcome === 'accepted') {
+                    document.getElementById('installPrompt').style.display = 'none';
+                    document.getElementById('pwaHeader').classList.add('show');
+                }
+                deferredPrompt = null;
+            }
+        });
+
+        // Detect if running as PWA
+        function isPWA() {
+            return window.matchMedia('(display-mode: standalone)').matches || 
+                   window.navigator.standalone === true;
+        }
+
+        if (isPWA()) {
+            document.getElementById('pwaHeader').classList.add('show');
+            document.getElementById('installPrompt').style.display = 'none';
+        }
+
+        // Online/Offline status
+        window.addEventListener('online', () => {
+            isOnline = true;
+            document.getElementById('offlineIndicator').style.display = 'none';
+            updateLastSync();
+        });
+
+        window.addEventListener('offline', () => {
+            isOnline = false;
+            document.getElementById('offlineIndicator').style.display = 'block';
+            setTimeout(() => {
+                document.getElementById('offlineIndicator').style.display = 'none';
+            }, 3000);
+        });
+
+        // Update last sync time
+        function updateLastSync() {
+            const now = new Date().toLocaleString('es-ES');
+            document.getElementById('lastSync').textContent = now;
+        }
+
+        // Navigation
+        function setActiveNav(element) {
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            element.classList.add('active');
+        }
+
+        // Share functionality
+        async function shareApp() {
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'Mi Amor ❤️',
+                        text: 'Una aplicación especial llena de amor',
+                        url: window.location.href
+                    });
+                } catch (err) {
+                    console.log('Error compartiendo:', err);
+                }
+            } else {
+                // Fallback - copy to clipboard
+                navigator.clipboard.writeText(window.location.href);
+                alert('¡Enlace copiado! Compártelo con amor 💕');
+            }
+        }
+
+        // Achievement celebration
+        function celebrateAchievement(element) {
+            // Vibration API (if supported)
+            if ('vibrate' in navigator) {
+                navigator.vibrate([100, 50, 100]);
+            }
+            
+            // Visual celebration
+            element.style.transform = 'scale(1.05)';
+            setTimeout(() => {
+                element.style.transform = 'scale(1)';
+            }, 300);
+            
+            // Create celebration hearts
+            createCelebrationHearts(element);
+        }
+
+        function createCelebrationHearts(element) {
+            const rect = element.getBoundingClientRect();
+            for (let i = 0; i < 5; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '💖';
+                heart.style.position = 'fixed';
+                heart.style.left = rect.left + (rect.width / 2) + 'px';
+                heart.style.top = rect.top + (rect.height / 2) + 'px';
+                heart.style.pointerEvents = 'none';
+                heart.style.zIndex = '2000';
+                heart.style.animation = `celebrationHeart 1s ease-out forwards`;
+                heart.style.animationDelay = i * 0.1 + 's';
+                document.body.appendChild(heart);
+                
+                setTimeout(() => heart.remove(), 1000);
+            }
+        }
+
+        // Add celebration animation
+        const celebrationCSS = `
+        @keyframes celebrationHeart {
+            0% {
+                transform: translate(-50%, -50%) scale(1) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(-50%, -50%) scale(0) rotate(180deg) translateY(-100px);
+                opacity: 0;
+            }
+        }`;
+        
+        const styleSheet = document.createElement('style');
+        styleSheet.textContent = celebrationCSS;
+        document.head.appendChild(styleSheet);
+
+        // Crear estrellas
+        function createStars() {
+            const starsContainer = document.querySelector('.stars');
+            for (let i = 0; i < 100; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.width = Math.random() * 3 + 1 + 'px';
+                star.style.height = star.style.width;
+                star.style.animationDelay = Math.random() * 2 + 's';
+                starsContainer.appendChild(star);
+            }
+        }
+
+        // Crear corazones flotantes
+        function createFloatingHeart() {
+            const heartsContainer = document.querySelector('.floating-hearts');
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart';
+            heart.innerHTML = '💖';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 2 + 's';
+            heartsContainer.appendChild(heart);
+
+            // Remover el corazón después de la animación
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        // Animación de aparición de secciones
+        function animateOnScroll() {
+            const sections = document.querySelectorAll('.section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        }
+
+        // Smooth scroll para navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Notificaciones push (simuladas)
+        function showLoveNotification() {
+            if ('Notification' in window && Notification.permission === 'granted') {
+                const messages = [
+                    '💖 Recordatorio: Eres increíble',
+                    '🌟 No olvides lo especial que eres',
+                    '❤️ Alguien te ama muchísimo',
+                    '🏆 Tus logros son admirables'
+                ];
+                const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+                
+                new Notification('Mi Amor', {
+                    body: randomMessage,
+                    icon: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzJfMiIgeDE9IjAiIHkxPSIwIiB4Mj0iMTkyIiB5Mj0iMTkyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzY2N0VFQSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzc2NEJBMiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iNDAiIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8yXzIpIi8+PHRleHQgeD0iOTYiIHk9IjExMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3MiIgZmlsbD0iI2ZmZmZmZiI+4p2k77iPPC90ZXh0Pjx0ZXh0IHg9Ijk2IiB5PSIxNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCI+TUkgQU1PUjwvdGV4dD48L3N2Zz4=',
+                    badge: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzIiIGhlaWdodD0iNzIiIHZpZXdCb3g9IjAgMCA3MiA3MiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIzNiIgY3k9IjM2IiByPSIzNiIgZmlsbD0iIzY2N0VFQSIvPjx0ZXh0IHg9IjM2IiB5PSI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIzMCIgZmlsbD0iI2ZmZmZmZiI+4p2k77iPPC90ZXh0Pjwvc3ZnPg=='
+                });
+            }
+        }
+
+        // Solicitar permisos de notificación
+        function requestNotificationPermission() {
+            if ('Notification' in window) {
+                Notification.requestPermission().then(permission => {
+                    if (permission === 'granted') {
+                        // Enviar notificaciones de amor cada 2 horas cuando esté instalada como PWA
+                        if (isPWA()) {
+                            setInterval(showLoveNotification, 2 * 60 * 60 * 1000);
+                        }
+                    }
+                });
+            }
+        }
+
+        // Inicializar
+        document.addEventListener('DOMContentLoaded', () => {
+            createStars();
+            animateOnScroll();
+            updateLastSync();
+            
+            // Crear corazones flotantes cada 3 segundos
+            setInterval(createFloatingHeart, 3000);
+            
+            // Solicitar permisos después de 5 segundos
+            setTimeout(requestNotificationPermission, 5000);
+        });
+
+        // Gesto de refresh (pull to refresh)
+        let startY = 0;
+        let pullDistance = 0;
+        let isPulling = false;
+
+        document.addEventListener('touchstart', (e) => {
+            if (window.scrollY === 0) {
+                startY = e.touches[0].clientY;
+                isPulling = true;
+            }
+        });
+
+        document.addEventListener('touchmove', (e) => {
+            if (isPulling && window.scrollY === 0) {
+                pullDistance = e.touches[0].clientY - startY;
+                if (pullDistance > 0 && pullDistance < 100) {
+                    document.body.style.transform = `translateY(${pullDistance}px)`;
+                    document.body.style.transition = 'none';
+                }
+            }
+        });
+
+        document.addEventListener('touchend', () => {
+            if (isPulling) {
+                document.body.style.transition = 'transform 0.3s ease';
+                document.body.style.transform = 'translateY(0)';
+                
+                if (pullDistance > 60) {
+                    // Simular refresh
+                    createFloatingHeart();
+                    showLoveNotification();
+                }
+                
+                isPulling = false;
+                pullDistance = 0;
+            }
+        });
+
+        // Detectar orientación del dispositivo
+        window.addEventListener('orientationchange', () => {
+            setTimeout(() => {
+                // Reajustar elementos si es necesario
+                createStars();
+            }, 500);
+        });
+
+        // Cache de datos para funcionamiento offline
+        const appData = {
+            messages: [
+                "Eres increíble tal como eres",
+                "Tu amor ilumina mi mundo",
+                "Cada día contigo es un regalo",
+                "Eres mi persona favorita en el universo"
+            ],
+            achievements: [
+                "Tu determinación inspira",
+                "Tu corazón es puro oro", 
+                "Tu inteligencia brilla",
+                "Tu humor alegra mis días",
+                "Tu fuerza es admirable"
+            ],
+            lastUpdated: new Date().toISOString()
+        };
+
+        // Guardar en localStorage para funcionamiento offline
+        try {
+            // En este caso usamos variables en memoria ya que localStorage no está disponible
+            window.appData = appData;
+        } catch (e) {
+            console.log('Usando almacenamiento en memoria');
+        }
+    </script>
+</body>
+</html>
